@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cmgc8m57m1rg5"]
+
+[ext_resource type="Texture2D" uid="uid://cebchy1a7qbvo" path="res://Gemini_Generated_Image_4rcbqm4rcbqm4rcb.png" id="1_0e48y"]
+[ext_resource type="Script" uid="uid://dalfw7yyhg3e5" path="res://node_2d.gd" id="1_epypp"]
+[ext_resource type="FontFile" uid="uid://dx8g2vrchl21k" path="res://Wariowareinc-BWWdn.ttf" id="2_epypp"]
+[ext_resource type="Script" uid="uid://cxvt4ktopgugm" path="res://quit.gd" id="3_epypp"]
+[ext_resource type="Script" uid="uid://dd1l8k4m2uec3" path="res://start.gd" id="4_q6r6c"]
+
+[node name="TitleScreen" type="Node2D" unique_id=1846059191]
+script = ExtResource("1_epypp")
+
+[node name="Backround" type="TextureRect" parent="." unique_id=1857407247]
+offset_right = 1376.0
+offset_bottom = 775.6447
+scale = Vector2(0.8396059, 0.8405911)
+texture = ExtResource("1_0e48y")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1974487112]
+offset_left = 449.0
+offset_top = 297.0
+offset_right = 592.0
+offset_bottom = 466.72906
+scale = Vector2(1.7238551, 1.5613115)
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=1544847605]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_epypp")
+theme_override_font_sizes/font_size = 26
+text = "Start Game"
+script = ExtResource("4_q6r6c")
+
+[node name="Settings" type="Button" parent="VBoxContainer" unique_id=865786408]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_epypp")
+theme_override_font_sizes/font_size = 26
+text = "Settings"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=1540469201]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_epypp")
+theme_override_font_sizes/font_size = 26
+text = "Quit"
+script = ExtResource("3_epypp")
+
+[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]

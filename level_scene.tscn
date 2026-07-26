@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b0v38b6626573"]
+
+[ext_resource type="Texture2D" uid="uid://cebchy1a7qbvo" path="res://Gemini_Generated_Image_4rcbqm4rcbqm4rcb.png" id="1_4quuv"]
+
+[node name="level_scene" type="Node2D" unique_id=1458074141]
+
+[node name="GeminiGeneratedImage4Rcbqm4Rcbqm4Rcb" type="Sprite2D" parent="." unique_id=826061790]
+position = Vector2(680, 528)
+texture = ExtResource("1_4quuv")
